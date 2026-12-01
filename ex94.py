@@ -8,3 +8,6 @@ for caractere in frase:
         resultado += caractere
     else:
         resultado += "-"
+
+
+print("\nResultado:", resultado)
