@@ -14,3 +14,7 @@ for caractere in frase:
         quantidade_consoantes += 1
     else:
         quantidade_outros += 1
+
+print(f"\nVogais: {quantidade_vogais}")
+print(f"Consoantes: {quantidade_consoantes}")
+print(f"Outros caracteres: {quantidade_outros}")
