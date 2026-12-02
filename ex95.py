@@ -7,3 +7,6 @@ for i in range(12):
             caracteres.append(caractere)
             break
         print("Digite apenas um caractere.")
+
+for i in range(0, 12, 2):
+    caracteres[i], caracteres[i + 1] = caracteres[i + 1], caracteres[i]
