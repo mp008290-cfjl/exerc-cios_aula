@@ -1,5 +1,7 @@
 caracteres = []
 
+print("programa para embaralhar as letras que você digitar")
+
 for i in range(12):
     while True:
         caractere = input(f"Digite o {i + 1}º caractere: ")
